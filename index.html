@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masakan Ibu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Style.css">
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="z-0 h-30 flex justify-between items-center mt-10 mx-2 bg-white px-10 py-5 border-b-4 border-slate-300 shadow-md rounded-lg mb-8">
+  <div class="text-sky-500 text-lg font-extrabold 
+  whitespace-nowrap" style="font-size: 30px;">
+    Masakan Ibu
+  </div>
+
+<button onclick="bukaKeranjang()" 
+class="bg-sky-500 text-white px-4 py-2 rounded-lg font-bold cursor-pointer"
+style="font-size: 20px;">
+  Pesanan saya : <span class="text-red-500" id="jumlah">0</span>
+</button>
+
+</nav>
+<!-- AKHIR NAVBAR -->
+
+
+<!-- POP-UP KERANJANG & KODE PESANAN -->
+<dialog id="modal" class="rounded-2xl p-6 max-w-sm w-full shadow-xl backdrop:bg-black/50 m-auto text-slate-700">
+  <h3 class="text-xl font-bold text-sky-500 mb-3">Daftar Pesanan</h3>
+  
+  <ul id="list-pesanan" class="mb-4 space-y-2 border-y py-3"></ul>
+
+  <div class="flex gap-2">
+    <button onclick="buatKode()" class="flex-1 bg-sky-500 hover:bg-sky-600 text-white py-2 rounded-lg font-bold cursor-pointer">
+      Buat Kode Kasir
+    </button>
+    <button onclick="modal.close()" class="bg-slate-200 hover:bg-slate-300 text-slate-700 px-4 py-2 rounded-lg font-semibold cursor-pointer">
+      Tutup
+    </button>
+  </div>
+</dialog>
+
+
+<!-- BANNER -->
+<section id="Home">
+        <h1 class="text-salmon-500 font-bold">Katalog Menu <span class="text-sky-500">Masakan Ibu</span></h1>
+        <p class="text-slate-500">Silahkan pilih pesanan anda, jika sudah <br> tunjukan pesanan anda ke kasir kami</p>
+</section>
+<!-- AKHIR BANNER -->
+
+
+<!-- ISI KONTEN -->
+<main class="utm">
+
+  <h2 class="titel2 font-semibold">Daftar Menu <span class="text-sky-500">Masakan Ibu</span> : </h2>
+
+
+<!-- Grid  -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 px-3 md:px-10">
+
+<!-- card 1 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/sapi.jpg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Daging Sapi Teriyaki</h3>
+           <p class="text-md text-slate-500">Daging sapi yang ditongseng dengan perpaduan saus
+            tiram
+            kecap dan cabai yang balance.
+           </p>
+          </div>
+
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- card 2 -->
+<div class="card">
+      <img class="foto card h-55 w-full "  src="./Assset/ayam.jpeg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Ayam Goreng</h3>
+           <p class="text-md text-slate-500">
+            Ayam yang dimarinasi selama 2 jam dengan bumbu dan rempah yang
+            melimpah  
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- Card 3 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/baso.jpeg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Mie bakso campur</h3>
+           <p class="text-md text-slate-500">
+            Bakso sapi yang dilengkapi dengan mie 
+            kuning dan bihun
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- CCard  4 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/lele.jpg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Lele Goreng</h3>
+           <p class="text-md text-slate-500">
+            Ikan lele yang digoreng sampai renyah dan gurih,
+            dilengkapi sambal pecel yang tidak terlalu pedas
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- CARD 5 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/nila.jpg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Nila bakar</h3>
+           <p class="text-md text-slate-500">
+            Ikan nila yang dibakar dengan bumbu yang melimpah,
+            dilengkapi dengan sambal kecap yang mantap
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- CARD 6 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/nasgor.jpg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Nasi goreng</h3>
+           <p class="text-md text-slate-500">
+            Solusi cepat saji, nasi goreng yang ditambah
+            topping yang melimpah  
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- Card 7 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/mrg.jpeg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Sate maranggi</h3>
+           <p class="text-md text-slate-500">
+            Sate sapi polos khas sunda yang dilengkapi
+            sambal sate maranggi
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+<!-- card 8 -->
+<div class="card">
+      <img class="foto card h-55 w-full"  src="./Assset/mdr.jpg" alt="">
+      <div class="ket">
+          <div>
+          <h3 class="font-semibold">Sate Madura</h3>
+           <p class="text-md text-slate-500">
+            Sate ayam yang dilengkapi bumbu kecap dan acar
+            khas madura
+           </p>
+          </div>
+      </div>
+      <button class="pesan p-2 mb-5 mt-5 self-center rounded-xl font-semibold 
+hover:outline-2 ">Masukan ke pesanan</button>
+</div>
+
+
+<!-- tutup grid -->
+</div>
+
+
+</main>
+
+
+<footer>
+    <p>&copy; 2026 Faiqurrahman </p>
+</footer>
+
+<script src="Script.js"></script>
+
+</body>
+</html>

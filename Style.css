@@ -1,0 +1,109 @@
+body{
+  background-color: aliceblue;
+  color: salmon;
+  line-height: 1.8;
+  zoom: 0.7;
+}
+
+#Home{
+  background-color: oldlace;
+  padding: 80px 20px;
+  text-align: center;
+}
+ #Home h1{
+  font-size: 36px;
+  margin-bottom: 12px;
+ }
+
+ #Home p {
+  font-size: 18px;
+  opacity: 2;
+  max-width: 600px;
+  margin: 0 auto;
+ }
+
+ .utm{
+  max-width: 1200px;
+  margin: 40px auto;
+  text-align: center;
+ }
+
+
+
+ .titel2{
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+ }
+
+ .fotocard{
+  background-color: azure;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  color: chartreuse;
+  font-weight:600 ;
+ }
+
+.ket{
+  padding: 20px;
+}
+
+.ket h3{
+  font-size: 20px;
+  margin-bottom: 10px;
+
+}
+
+.card {
+  background-color: oldlace;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  border: 1px solid rgba(0,0,0,0.05);
+
+  /* Kunci tinggi card & susun dari atas ke bawah */
+  display: flex;
+  flex-direction: column;
+}
+
+.ket {
+  padding: 20px;
+
+  /* Paksa area .ket memanjang sampai dasar card & dorong tombol ke bawah */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag{
+  display: inline-block;
+  background-color: aquamarine;
+  border-radius: 40px;
+  color: rebeccapurple;
+  padding: 4px 10px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  }
+
+.pesan{
+  background-color: aquamarine;
+  color: rebeccapurple;
+}
+  
+footer{
+  padding: 20px;
+  background-color: oldlace;
+  margin-top: 60px;
+  border-top: 1px solid  0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  font-size: 14px
+  }
+
+  nav{
+    background-color: oldlace;
+  }
+
+
